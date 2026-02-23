@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FH VPR - الصفحة الرئيسية</title>
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+    <meta name="theme-color" content="#7B2FFB">
+    <style>
+        body {
+            background: linear-gradient(135deg, #7B2FFB 0%, #F357FF 100%);
+            color: white;
+            min-height: 100vh;
+            font-family: 'Cairo', 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .fh-logo {
+            width: 180px;
+            height: 180px;
+            background: url('../icon-192.png') no-repeat center/contain;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 48px;
+            color: #FFD700;
+            margin-bottom: 10px;
+            text-shadow: 0 0 30px #C77DFF;
+        }
+        .nav-btn {
+            background: #9B4D8C;
+            color: white;
+            border: none;
+            border-radius: 40px;
+            padding: 18px 40px;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 15px;
+            cursor: pointer;
+            box-shadow: 0 0 20px #C77DFF;
+            transition: background 0.2s;
+        }
+        .nav-btn:hover {
+            background: #C77DFF;
+        }
+    </style>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('../service-worker.js');
+        });
+      }
+    </script>
+</head>
+<body>
+    <div class="fh-logo"></div>
+    <h1>🔥 FH VPR 🔥</h1>
+    <div style="font-size: 24px; color: #FFD700; margin-bottom: 30px;">الفايبر - FIRE HAWK</div>
+    <button class="nav-btn" onclick="location.href='leadership.html'">القيادة العليا</button>
+    <button class="nav-btn" onclick="location.href='airforce.html'">القوات الجوية</button>
+    <button class="nav-btn" onclick="location.href='groundforce.html'">القوات الأرضية</button>
+    <button class="nav-btn" onclick="location.href='devteam.html'">فريق التطوير</button>
+    <button class="nav-btn" onclick="location.href='links.html'">الروابط</button>
+</body>
+</html>

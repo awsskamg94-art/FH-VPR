@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FH VPR - الروابط</title>
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+    <meta name="theme-color" content="#7B2FFB">
+    <style>
+        body {
+            background: linear-gradient(135deg, #7B2FFB 0%, #F357FF 100%);
+            color: white;
+            min-height: 100vh;
+            font-family: 'Cairo', 'Arial', sans-serif;
+        }
+        .page-box {
+            max-width: 500px;
+            margin: 40px auto;
+            background: rgba(123,47,251,0.2);
+            border-radius: 40px;
+            padding: 30px;
+            box-shadow: 0 0 40px #C77DFF;
+        }
+        .card-header {
+            font-size: 32px;
+            color: #FFD700;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .link-section {
+            margin: 20px 0;
+        }
+        .link-title {
+            color: #C77DFF;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+        .link-box {
+            background: #2D1B2C;
+            padding: 10px;
+            border-radius: 10px;
+            word-break: break-all;
+            color: #FFD700;
+            font-size: 18px;
+        }
+        .nav-btn {
+            background: #9B4D8C;
+            color: white;
+            border: none;
+            border-radius: 40px;
+            padding: 12px 30px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 20px #C77DFF;
+            transition: background 0.2s;
+        }
+        .nav-btn:hover {
+            background: #C77DFF;
+        }
+        .apply-btn {
+            background: #FFD700;
+            color: #7B2FFB;
+            border: none;
+            border-radius: 40px;
+            padding: 12px 30px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            box-shadow: 0 0 20px #C77DFF;
+            transition: background 0.2s;
+        }
+        .apply-btn:hover {
+            background: #C77DFF;
+            color: #FFD700;
+        }
+    </style>
+    <script>
+        function applySite() {
+            window.open('https://309ceb8f-9f0a-486d-a49e-0a9e352ecc6c-00-3kw1sjsa2725a.riker.replit.dev', '_blank');
+        }
+        function applyDiscord() {
+            window.open('https://discord.gg/WwsTQ7rj', '_blank');
+        }
+    </script>
+</head>
+<body>
+    <div class="page-box">
+        <div class="card-header">🔗 الروابط</div>
+        <div class="link-section">
+            <div class="link-title">📝 رابط التقديم:</div>
+            <div class="link-box">https://309ceb8f-9f0a-486d-a49e-0a9e352ecc6c-00-3kw1sjsa2725a.riker.replit.dev</div>
+            <button class="apply-btn" onclick="applySite()">التقديم عبر الموقع</button>
+        </div>
+        <div class="link-section">
+            <div class="link-title">💬 الدسكورد:</div>
+            <div class="link-box">https://discord.gg/WwsTQ7rj</div>
+            <button class="apply-btn" onclick="applyDiscord()">التقديم عبر الدسكورد</button>
+        </div>
+        <button class="nav-btn" onclick="location.href='home.html'">العودة للصفحة الرئيسية</button>
+    </div>
+</body>
+</html>
